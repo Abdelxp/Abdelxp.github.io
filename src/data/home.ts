@@ -59,4 +59,29 @@ export const STACK = [
   { name: 'Java', useCases: ['POO', 'Aplicaciones'] },
   { name: 'Python', useCases: ['Fundamentos', 'Scripts'] },
   { name: 'C++', useCases: ['Programación'] },
-  { name: 'C', useCases:
+  { name: 'C', useCases:  ['Fundamentos'] },
+  { name: 'SQL Server', useCases: ['Modelado', 'T-SQL'] },
+]
+
+export const TOOLS = {
+  title: 'Herramientas',
+  description: 'Lo que uso para programar.',
+  tools: ['IntelliJ IDEA', 'VS Code', 'SSMS', 'GitHub'],
+}
+
+export const LIFE = {
+  title: 'Encuéntrame',
+  interests: [
+    { label: 'GitHub', href: LINKS.github, external: true, icon: 'spark' },
+    { label: 'LinkedIn', href: LINKS.linkedin, external: true, icon: 'compass' },
+    { label: 'Instagram', href: LINKS.instagram, external: true, icon: 'camera' },
+  ] satisfies IconLink[],
+  caption: 'Mis redes y mi código.',
+}
+
+export const CONTACT = {
+  href: LINKS.email,
+  heading: '¿Tienes una oportunidad?',
+  subheading: 'Conversemos.',
+  action: 'Escríbeme',
+}
