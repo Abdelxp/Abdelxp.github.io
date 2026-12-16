@@ -34,15 +34,11 @@ export const SOCIALS = [
   { label: 'Instagram', href: LINKS.instagram },
 ]
 
-/** Shown in the footer and as `sameAs` in structured data. */
-export const SOCIALS = [{ label: 'GitHub', href: LINKS.github }]
-
 export const NAV = [
   { label: 'Sobre mí', href: '/about/' },
   { label: 'Experiencia', href: '/work/' },
   { label: 'Proyectos', href: '/experiments/' },
 ]
-
 export const PAGES = {
   about: {
     title: 'Sobre mí',
