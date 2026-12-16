@@ -5,30 +5,26 @@
  */
 
 export const SITE = {
-  /** Your name; used as the site title. */
-  title: 'Alex Morgan',
+  title: 'Abdel Farid Vasquez Vela',
   description:
-    'Product engineer in Lisbon. Design systems, web apps, and small tools that ship.',
-  /** Default author on posts and in feeds. */
-  author: 'Alex Morgan',
-  jobTitle: 'Product Engineer',
-  /** Letter in the header badge. */
+    'Portafolio de Abdel Vasquez, estudiante de Ingeniería de Sistemas en la UPN. Proyectos de programación y bases de datos.',
+  author: 'Abdel Farid Vasquez Vela',
+  jobTitle: 'Estudiante de Ingeniería de Sistemas',
   monogram: 'A',
-  /** Letters on generated share images. */
-  ogMonogram: 'AM',
-  lang: 'en',
-  /** "Source" link in the footer; empty string hides it. */
-  sourceUrl: 'https://github.com/trivedi-vatsal/astro-terrazzo',
+  ogMonogram: 'AV',
+  lang: 'es',
+  sourceUrl: 'https://github.com/Abdelxp/Abdelxp.github.io',
 }
 
 export const LINKS = {
-  email: 'mailto:hello@example.com',
-  github: 'https://github.com',
-  linkedin: 'https://linkedin.com',
-  instagram: 'https://instagram.com',
-  dribbble: 'https://dribbble.com',
-  behance: 'https://behance.net',
-  devto: 'https://dev.to',
+  email: 'mailto:ab.delvasquez23@gmail.com',
+  github: 'https://github.com/Abdelxp',
+  linkedin: 'https://www.linkedin.com/in/abdel-vasquez-36b941380',
+  instagram: 'https://www.instagram.com/abdelzvh/',
+  // Sin cuenta: no los borres, la plantilla puede usarlos
+  dribbble: 'https://github.com/Abdelxp',
+  behance: 'https://github.com/Abdelxp',
+  devto: 'https://github.com/Abdelxp',
 }
 
 /** Shown in the footer and as `sameAs` in structured data. */
@@ -38,30 +34,30 @@ export const SOCIALS = [
   { label: 'Instagram', href: LINKS.instagram },
 ]
 
+/** Shown in the footer and as `sameAs` in structured data. */
+export const SOCIALS = [{ label: 'GitHub', href: LINKS.github }]
+
 export const NAV = [
-  { label: 'About', href: '/about/' },
-  { label: 'Work', href: '/work/' },
-  { label: 'Experiments', href: '/experiments/' },
-  { label: 'Journal', href: '/blog/' },
+  { label: 'Sobre mí', href: '/about/' },
+  { label: 'Experiencia', href: '/work/' },
+  { label: 'Proyectos', href: '/experiments/' },
 ]
 
 export const PAGES = {
   about: {
-    title: 'About',
-    description:
-      'Product engineer in Lisbon. Bio, stack, and life outside code.',
+    title: 'Sobre mí',
+    description: 'Estudiante de Ingeniería de Sistemas en Trujillo, Perú.',
   },
   work: {
-    title: 'Work',
-    description:
-      'I build design systems and the web apps that use them, and lead projects from the first sketch to the production release.',
+    title: 'Experiencia',
+    description: 'Mi experiencia laboral y mi formación.',
   },
   experiments: {
-    title: 'Experiments',
-    description: 'Side projects, tools, and design studies.',
+    title: 'Proyectos',
+    description: 'Proyectos de programación y bases de datos.',
   },
   blog: {
-    title: 'Journal',
-    description: 'Notes on design systems, the web, and building things.',
+    title: 'Blog',
+    description: 'Apuntes sobre lo que voy aprendiendo.',
   },
 }
