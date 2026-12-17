@@ -34,26 +34,10 @@ export const SOCIALS = [
   { label: 'Instagram', href: LINKS.instagram },
 ]
 
-export const NAV = [
-  { label: 'Sobre mí', href: '/about/' },
-  { label: 'Experiencia', href: '/work/' },
-  { label: 'Proyectos', href: '/experiments/' },
-]
+export const NAV = [{ label: 'Experiencia', href: '/work/' }]
 export const PAGES = {
-  about: {
-    title: 'Sobre mí',
-    description: 'Estudiante de Ingeniería de Sistemas en Trujillo, Perú.',
-  },
   work: {
     title: 'Experiencia',
     description: 'Mi experiencia laboral y mi formación.',
-  },
-  experiments: {
-    title: 'Proyectos',
-    description: 'Proyectos de programación y bases de datos.',
-  },
-  blog: {
-    title: 'Blog',
-    description: 'Apuntes sobre lo que voy aprendiendo.',
   },
 }

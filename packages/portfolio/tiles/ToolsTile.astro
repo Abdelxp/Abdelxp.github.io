@@ -27,15 +27,11 @@ const { title, description, tools } = Astro.props
     </p>
   </div>
 
-  <ul class="mt-5 grid grid-cols-4 gap-3">
-    {tools.map((tool, i) => (
-      <li
-        class="border-border/70 bg-secondary/45 hover:bg-secondary bento-wake bento-wake-cell flex aspect-square items-center justify-center rounded-xl border transition-colors"
-        style={`--wake-delay: ${i * 40}ms`}
-        title={tool}
-      >
-        <span class="sr-only">{tool}</span>
-        <BrandIcon name={tool} class="size-7" colored />
+  <ul class="mt-5 flex flex-wrap gap-2">
+    {tools.map((tool) => (
+      <li class="border-border/70 bg-secondary/45 flex items-center gap-2 rounded-lg border px-3 py-2 text-sm font-medium">
+        <BrandIcon name={tool} class="size-4" colored />
+        {tool}
       </li>
     ))}
   </ul>

@@ -6,9 +6,12 @@ export const IDENTITY = {
   name: SITE.title,
   statement:
     'Estudio Ingeniería de Sistemas y me interesan la programación y las bases de datos. Busco seguir aprendiendo y aportar en un equipo.',
-  primary: { label: 'Ver proyectos', href: '/experiments/' },
-  secondary: { label: 'Sobre mí', href: '/about/' },
-  location: { label: 'Trujillo, Perú', href: '/about/#place' },
+  primary: { label: 'Ver experiencia', href: '/work/' },
+  secondary: { label: 'Mi GitHub', href: LINKS.github },
+  location: {
+    label: 'Trujillo, Perú',
+    href: 'https://www.openstreetmap.org/?mlat=-8.1116&mlon=-79.0288#map=13/-8.1116/-79.0288',
+  },
   meta: [
     { label: 'Estudios', value: 'UPN, desde 2024' },
     { label: 'Enfoque', value: 'Software y datos' },
@@ -29,8 +32,8 @@ export const FEATURED = {
     'Sistema para restaurantes: inventario en varios almacenes, compras, mermas y punto de venta.',
   tags: ['Java', 'Spring Boot', 'SQL Server'],
   caption: 'Proyecto en desarrollo',
-  href: '/experiments/',
-  external: false,
+  href: LINKS.github,
+  external: true,
 }
 
 export const BUILDING = {
@@ -39,7 +42,7 @@ export const BUILDING = {
   summary:
     'Alquiler de habitaciones en Java y diseño de base de datos para un sistema de matrícula.',
   tags: ['Java', 'POO', 'SQL', 'UML'],
-  href: '/experiments/',
+  href: LINKS.github,
 }
 
 export const SELECTED_WORK = {
@@ -59,7 +62,7 @@ export const STACK = [
   { name: 'Java', useCases: ['POO', 'Aplicaciones'] },
   { name: 'Python', useCases: ['Fundamentos', 'Scripts'] },
   { name: 'C++', useCases: ['Programación'] },
-  { name: 'C', useCases:  ['Fundamentos'] },
+  { name: 'C', useCases: ['Fundamentos'] },
   { name: 'SQL Server', useCases: ['Modelado', 'T-SQL'] },
 ]
 
@@ -73,15 +76,18 @@ export const LIFE = {
   title: 'Encuéntrame',
   interests: [
     { label: 'GitHub', href: LINKS.github, external: true, icon: 'spark' },
-    { label: 'LinkedIn', href: LINKS.linkedin, external: true, icon: 'compass' },
-    { label: 'Instagram', href: LINKS.instagram, external: true, icon: 'camera' },
+    {
+      label: 'LinkedIn',
+      href: LINKS.linkedin,
+      external: true,
+      icon: 'compass',
+    },
+    {
+      label: 'Instagram',
+      href: LINKS.instagram,
+      external: true,
+      icon: 'camera',
+    },
   ] satisfies IconLink[],
   caption: 'Mis redes y mi código.',
-}
-
-export const CONTACT = {
-  href: LINKS.email,
-  heading: '¿Tienes una oportunidad?',
-  subheading: 'Conversemos.',
-  action: 'Escríbeme',
 }

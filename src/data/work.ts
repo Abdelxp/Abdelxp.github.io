@@ -1,8 +1,7 @@
-import type { Highlight, Role } from '@terrazzo/portfolio'
+import type { Role } from '@terrazzo/portfolio'
 
 /** Shown under the Work page title. */
-export const FOCUS_AREAS =
-  'Programación, bases de datos y trabajo en equipo.'
+export const FOCUS_AREAS = 'Programación, bases de datos y trabajo en equipo.'
 
 /** Newest first. Roles at the same company are grouped on the Work page. */
 export const ROLES: Role[] = [
@@ -26,5 +25,3 @@ export const ROLES: Role[] = [
     skills: ['Atención al cliente', 'Trabajo en equipo'],
   },
 ]
-
-export const HIGHLIGHTS: Highlight[] = []
