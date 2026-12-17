@@ -69,7 +69,15 @@ export const STACK = [
 export const TOOLS = {
   title: 'Herramientas',
   description: 'Lo que uso para programar.',
-  tools: ['IntelliJ IDEA', 'VS Code', 'SSMS', 'GitHub'],
+  tools: [
+    'IntelliJ IDEA',
+    'VS Code',
+    'Visual Studio',
+    'NetBeans',
+    'SSMS',
+    'Docker Desktop',
+    'GitHub Desktop',
+  ],
 }
 
 export const LIFE = {
@@ -91,3 +99,21 @@ export const LIFE = {
   ] satisfies IconLink[],
   caption: 'Mis redes y mi código.',
 }
+
+export const REPOS = [
+  {
+    name: 'Nova Defender · Recursividad',
+    description: 'Juego de aviones en Python (Pygame) y web, con autopiloto calculado con recursividad.',
+    href: 'https://github.com/Abdelxp/Analisis-Recursividad',
+  },
+  {
+    name: 'Defensor Galáctico · Programación dinámica',
+    description: 'Juego de naves cuyo autopiloto usa programación dinámica.',
+    href: 'https://github.com/Abdelxp/Analisis-Dinamica',
+  },
+  {
+    name: 'Alquiler de habitaciones',
+    description: 'Proyecto grupal en Java para gestionar habitaciones, inquilinos y tarifas.',
+    href: 'https://github.com/mathiasb-cloud/App_AlquilerHabitacionesPOO',
+  },
+]

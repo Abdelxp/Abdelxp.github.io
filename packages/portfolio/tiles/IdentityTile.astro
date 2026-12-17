@@ -9,15 +9,17 @@ const { eyebrow, name, statement, primary, secondary, location, meta } =
   Astro.props
 const escape = (value: string) =>
   value.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)
-// One word per line, then an accent dot. Built as a string so no whitespace
+// Nombres arriba, apellidos abajo, then an accent dot. Built as a string so no whitespace
 // sneaks in between the last word and the dot.
-const nameHtml = `${name.split(' ').map(escape).join('<br />')}<span>.</span>`
+const words = name.split(' ')
+const lines = [words.slice(0, 2).join(' '), words.slice(2).join(' ')]
+const nameHtml = `${lines.map(escape).join('<br />')}<span>.</span>`
 ---
 
 <BentoTile
   id="identity"
   tile="identity"
-  class="identity-tile order-1 col-span-1 sm:col-span-2 lg:col-span-8"
+  class="identity-tile order-1 col-span-1 sm:col-span-2 lg:col-span-12"
   as="section"
   label="Introduction"
 >
@@ -85,7 +87,7 @@ const nameHtml = `${name.split(' ').map(escape).join('<br />')}<span>.</span>`
     gap: 24px;
   }
   .identity-photo {
-    width: clamp(110px, 16vw, 190px);
+    width: clamp(120px, 22vw, 300px);
     height: auto;
     flex-shrink: 0;
     border: 1px solid hsl(var(--border));
@@ -93,7 +95,7 @@ const nameHtml = `${name.split(' ').map(escape).join('<br />')}<span>.</span>`
     background: white;
   }
   h1 {
-    font-size: clamp(36px, 4vw, 52px);
+    font-size: clamp(40px, 6vw, 76px);
     line-height: 1.05;
     letter-spacing: -0.065em;
     font-weight: 600;

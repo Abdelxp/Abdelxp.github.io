@@ -48,7 +48,7 @@ for (const role of roles) {
         </h3>
         {current && (
           <span class="relative flex items-center justify-center">
-            <span class="sr-only">Current employer</span>
+            <span class="sr-only">Empleo actual</span>
             <span class="bg-primary absolute inline-flex size-3 animate-ping rounded-full opacity-50 motion-reduce:animate-none" />
             <span class="bg-primary relative inline-flex size-2 rounded-full" />
           </span>
@@ -87,18 +87,18 @@ for (const role of roles) {
                 {role.type && (
                   <>
                     <div>
-                      <dt class="sr-only">Employment type</dt>
-                      <dd>{role.type}</dd>
+                      <dt class="sr-only">Tipo de empleo</dt>
+                      <dd>{role.type === 'Part-time' ? 'Medio tiempo' : role.type}</dd>
                     </div>
                     <span class="bg-border h-4 w-px" aria-hidden="true" />
                   </>
                 )}
                 <div>
-                  <dt class="sr-only">Employment period</dt>
+                  <dt class="sr-only">Periodo</dt>
                   <dd class="flex items-center gap-0.5 tabular-nums">
                     <span>{role.start.slice(0, 4)}</span>
                     <span class="font-mono">-</span>
-                    <span>{role.end ? role.end.slice(0, 4) : 'Present'}</span>
+                    <span>{role.end ? role.end.slice(0, 4) : 'Actualidad'}</span>
                   </dd>
                 </div>
               </dl>

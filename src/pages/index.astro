@@ -1,6 +1,5 @@
 ---
 import {
-  BuildingTile,
   FeaturedTile,
   IdentityTile,
   LifeTile,
@@ -12,11 +11,11 @@ import {
 import BaseLayout from '../layouts/BaseLayout.astro'
 import { SITE } from '../config.ts'
 import {
-  BUILDING,
   FEATURED,
   IDENTITY,
   LIFE,
   NOW,
+  REPOS,
   SELECTED_WORK,
   STACK,
   TOOLS,
@@ -29,7 +28,19 @@ import {
       <IdentityTile {...IDENTITY} />
       <NowTile {...NOW} />
       <FeaturedTile {...FEATURED} />
-      <BuildingTile {...BUILDING} />
+      <section class="bento-tile cursos-tile col-span-1 p-5 sm:col-span-2 sm:p-6 lg:col-span-5" aria-labelledby="cursos-title">
+        <h2 id="cursos-title" class="text-2xl font-semibold tracking-tight">Proyectos de cursos</h2>
+        <ul class="mt-4 grid gap-3">
+          {REPOS.map((repo) => (
+            <li>
+              <a class="border-border hover:border-primary block rounded-lg border p-3" href={repo.href} target="_blank" rel="noopener noreferrer">
+                <span class="font-medium">{repo.name} ↗</span>
+                <span class="text-muted-foreground mt-1 block text-sm">{repo.description}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
       <StackTile items={STACK} />
       <ToolsTile {...TOOLS} />
       <LifeTile {...LIFE} />
@@ -41,6 +52,12 @@ import {
 <style>
   .home-bento {
     gap: 16px;
+  }
+  .cursos-tile {
+    order: 3;
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--tile-radius);
+    background: hsl(var(--card));
   }
   .home-bento :global(.bento-tile) {
     border-radius: var(--tile-radius);
@@ -54,6 +71,9 @@ import {
     background: hsl(var(--secondary) / 0.55);
   }
   @media (min-width: 1024px) {
+    .home-bento .cursos-tile {
+      order: 4;
+    }
     .home-bento :global([data-tile='featured']) {
       order: 3;
       grid-column: span 7;
