@@ -23,7 +23,16 @@ const nameHtml = `${name.split(' ').map(escape).join('<br />')}<span>.</span>`
 >
   <div class="identity-copy">
     <p class="bento-label bento-wake bento-wake-label">{eyebrow}</p>
-    <h1 class="bento-wake bento-wake-title" set:html={nameHtml} />
+    <div class="identity-head">
+      <h1 class="bento-wake bento-wake-title" set:html={nameHtml} />
+      <img
+        class="identity-photo"
+        src={withBase('/foto.jpg')}
+        alt={name}
+        width="720"
+        height="900"
+      />
+    </div>
     <p class="identity-description">{statement}</p>
     <div class="identity-actions">
       <a
@@ -69,8 +78,22 @@ const nameHtml = `${name.split(' ').map(escape).join('<br />')}<span>.</span>`
     padding: 34px 34px 28px;
     min-width: 0;
   }
+  .identity-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .identity-photo {
+    width: clamp(110px, 16vw, 190px);
+    height: auto;
+    flex-shrink: 0;
+    border: 1px solid hsl(var(--border));
+    border-radius: 16px;
+    background: white;
+  }
   h1 {
-    font-size: clamp(48px, 5.5vw, 72px);
+    font-size: clamp(36px, 4vw, 52px);
     line-height: 1.05;
     letter-spacing: -0.065em;
     font-weight: 600;
@@ -178,7 +201,7 @@ const nameHtml = `${name.split(' ').map(escape).join('<br />')}<span>.</span>`
       padding: 26px;
     }
     h1 {
-      font-size: 2.75rem;
+      font-size: 2rem;
     }
     .identity-description {
       max-width: none;
